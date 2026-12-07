@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:cleaver",
+  "text": [
+    {
+      "text": "O Espadão é uma arma de alto dano, mas de balanço lento."
+    },
+    {
+      "text": "",
+      "linebreak": true
+    },
+    {
+      "text": "Cortem as cabeças!",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Arma Forte",
+    "Balanço Lento",
+    "Começa com Decaptação II"
+  ]
+}

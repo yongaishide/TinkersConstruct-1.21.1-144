@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:cleaver",
+  "text": [
+    {
+      "text": "L'Écorcheur est une arme puissante mais lente."
+    },
+    {
+      "text": "",
+      "linebreak": true
+    },
+    {
+      "text": "Qu'on leur coupe la tête !",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Arme puissante",
+    "Attaques lentes",
+    "Débute avec Découpe II"
+  ]
+}

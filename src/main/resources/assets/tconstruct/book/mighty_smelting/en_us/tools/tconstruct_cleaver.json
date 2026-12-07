@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:cleaver",
+  "text": [
+    {
+      "text": "The Cleaver is a high damage, slow swinging weapon."
+    },
+    {
+      "text": "",
+      "linebreak": true
+    },
+    {
+      "text": "Off with their heads!",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Strong Weapon",
+    "Slow Swinging",
+    "Starts with Severing II"
+  ]
+}

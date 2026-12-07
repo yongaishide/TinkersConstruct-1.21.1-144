@@ -1,0 +1,37 @@
+{
+  "type": "tconstruct:swappable_modifier",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "tconstruct:enderbark_planks"
+    },
+    {
+      "item": "tconstruct:ender_slime_sapling"
+    },
+    {
+      "item": "tconstruct:enderbark_planks"
+    }
+  ],
+  "result": {
+    "name": "tconstruct:embellishment",
+    "value": "tconstruct:enderslime"
+  },
+  "tools": [
+    {
+      "item": "tconstruct:slime_helmet"
+    },
+    {
+      "item": "tconstruct:slimy_chestplate"
+    },
+    {
+      "item": "tconstruct:slime_leggings"
+    },
+    {
+      "item": "tconstruct:slime_boots"
+    },
+    {
+      "item": "tconstruct:slime_wings"
+    }
+  ],
+  "variant_formatter": "tconstruct:material"
+}

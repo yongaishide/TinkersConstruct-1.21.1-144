@@ -1,0 +1,21 @@
+{
+  "tool": "tconstruct:cleaver",
+  "text": [
+    {
+      "text": "Satır yüksek hasarlı, düşük savurmalı bir silahtır."
+    },
+    {
+      "text": "",
+      "linebreak": true
+    },
+    {
+      "text": "Onların başlarıyla defol!",
+      "paragraph": true
+    }
+  ],
+  "properties": [
+    "Güçlü Silah",
+    "Yavaş Savurma",
+    "Koparma II ile başlar"
+  ]
+}

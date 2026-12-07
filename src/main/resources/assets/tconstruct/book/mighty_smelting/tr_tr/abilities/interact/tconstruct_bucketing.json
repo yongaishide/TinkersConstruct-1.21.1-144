@@ -1,0 +1,35 @@
+{
+  "modifier_id": "tconstruct:bucketing",
+  "text": [
+    {
+      "text": "§oBu bir kova.§r"
+    },
+    {
+      "text": "",
+      "linebreak": true
+    },
+    {
+      "text": "§lSevgili Tanrım.§r"
+    },
+    {
+      "text": "",
+      "linebreak": true
+    },
+    {
+      "text": "§oDahası var.§r"
+    },
+    {
+      "text": "",
+      "linebreak": true
+    },
+    {
+      "text": "§lYoook.§r"
+    }
+  ],
+  "effects": [
+    "Aracın artık bir kova",
+    "Tank boyutu tank yükseltmesiyle artırılabilir",
+    "Tek seviye",
+    "1 yetenek yuvası gerekir"
+  ]
+}

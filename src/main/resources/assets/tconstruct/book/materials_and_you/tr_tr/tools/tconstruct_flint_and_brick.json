@@ -1,0 +1,20 @@
+{
+  "tool": "tconstruct:flint_and_brick",
+  "text": [
+    {
+      "text": "Çakmak Taşı ve Tuğla ateş başlatmak için etkili bir karşılanabilir araçtır."
+    },
+    {
+      "text": "",
+      "linebreak": true
+    },
+    {
+      "text": "Öbür çoğu araçtan farklı olarak çalışma istasyonunda veya çalışma masasında üretilir."
+    }
+  ],
+  "properties": [
+    "Ateş oluştur",
+    "Ateşli 1 ile başlar",
+    "Kararmış veya kavrulmuş tuğla ile onarılır"
+  ]
+}

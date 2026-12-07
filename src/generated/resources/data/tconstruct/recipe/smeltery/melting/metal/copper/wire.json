@@ -1,0 +1,18 @@
+{
+  "type": "tconstruct:melting",
+  "neoforge:conditions": [
+    {
+      "type": "mantle:tag_filled",
+      "tag": "c:wires/copper"
+    }
+  ],
+  "ingredient": {
+    "tag": "c:wires/copper"
+  },
+  "result": {
+    "amount": 72,
+    "tag": "c:molten_copper"
+  },
+  "temperature": 500,
+  "time": 10
+}

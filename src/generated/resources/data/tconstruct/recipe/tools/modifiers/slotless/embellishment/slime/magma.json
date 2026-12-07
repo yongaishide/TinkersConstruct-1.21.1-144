@@ -1,0 +1,37 @@
+{
+  "type": "tconstruct:swappable_modifier",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "minecraft:magma_block"
+    },
+    {
+      "item": "minecraft:magma_cream"
+    },
+    {
+      "item": "minecraft:magma_block"
+    }
+  ],
+  "result": {
+    "name": "tconstruct:embellishment",
+    "value": "tconstruct:magma"
+  },
+  "tools": [
+    {
+      "item": "tconstruct:slime_helmet"
+    },
+    {
+      "item": "tconstruct:slimy_chestplate"
+    },
+    {
+      "item": "tconstruct:slime_leggings"
+    },
+    {
+      "item": "tconstruct:slime_boots"
+    },
+    {
+      "item": "tconstruct:slime_wings"
+    }
+  ],
+  "variant_formatter": "tconstruct:material"
+}

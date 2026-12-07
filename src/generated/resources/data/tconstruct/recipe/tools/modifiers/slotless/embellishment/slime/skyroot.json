@@ -1,0 +1,37 @@
+{
+  "type": "tconstruct:swappable_modifier",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "tconstruct:skyroot_planks"
+    },
+    {
+      "item": "tconstruct:sky_slime_sapling"
+    },
+    {
+      "item": "tconstruct:skyroot_planks"
+    }
+  ],
+  "result": {
+    "name": "tconstruct:embellishment",
+    "value": "tconstruct:skyslime"
+  },
+  "tools": [
+    {
+      "item": "tconstruct:slime_helmet"
+    },
+    {
+      "item": "tconstruct:slimy_chestplate"
+    },
+    {
+      "item": "tconstruct:slime_leggings"
+    },
+    {
+      "item": "tconstruct:slime_boots"
+    },
+    {
+      "item": "tconstruct:slime_wings"
+    }
+  ],
+  "variant_formatter": "tconstruct:material"
+}
